@@ -1,0 +1,14 @@
+# Python and Django generated files
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+
+# Local environments and secrets
+.venv/
+venv/
+env/
+.env
+
+# Local nested repository metadata kept outside the root history
+.git.backup/

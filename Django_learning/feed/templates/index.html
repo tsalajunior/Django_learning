@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div>{% include 'form.html' with action='/' %}</div>
+{% for message in messages %}
+<div>{% include 'message.html' with message=message %}</div>
+{% endfor %}
+{% endblock %}
